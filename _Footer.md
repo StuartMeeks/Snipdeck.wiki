@@ -1,0 +1,1 @@
+[Snipdeck](https://github.com/StuartMeeks/Snipdeck) · [Releases](https://github.com/StuartMeeks/Snipdeck/releases) · [Issues](https://github.com/StuartMeeks/Snipdeck/issues) · [Changelog](https://github.com/StuartMeeks/Snipdeck/blob/main/CHANGELOG.md) · Apache Licence 2.0
