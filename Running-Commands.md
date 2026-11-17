@@ -37,7 +37,8 @@ normal console:
 - **Cancel** stops the run and kills the whole process tree.
 - A status line shows a spinner and elapsed time while running, then an **exit-code
   badge** and **duration** when the command finishes.
-- When finished you can **Copy command** or **Run again**.
+- When finished you can **Copy command** or **Run again**. Run again reopens the
+  parameter fill with this run's values already filled in (see [[Run History]]).
 
 ## Run lifecycle
 

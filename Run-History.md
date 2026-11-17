@@ -27,9 +27,18 @@ again** is available.
 
 ## Run again
 
-**Run again** re-runs the same Snip from scratch — it walks the normal Run flow
-(parameter fill and dry-run preview) so you can confirm before it executes. If the
-original Snip has since been deleted, Snipdeck tells you it's no longer available.
+**Run again** re-runs the same Snip. It walks the normal Run flow (parameter fill and
+dry-run preview) so you can confirm before it executes, but the parameter fill opens
+**pre-filled with the values from the run you started it from**, rather than the
+parameter defaults. Change any of them before confirming if you need to.
+
+- A value is dropped, and the parameter's default used instead, if it no longer fits
+  the Snip: the parameter has since been removed, or a choice value is no longer one
+  of the options.
+- Runs recorded before version 1.2.0 didn't store their parameter values, so Run
+  again on those starts from the defaults.
+- If the original Snip has since been deleted, Snipdeck tells you it's no longer
+  available.
 
 ## Delete and clear
 
